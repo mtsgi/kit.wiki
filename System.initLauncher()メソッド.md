@@ -1,4 +1,4 @@
-`System > supportオブジェクト`
+`System > initLauncherメソッド`
 ## S.initLauncher
 initLauncher()メソッドは、引数のオブジェクトを基にランチャーの初期化を実行します。
 ### 書式
